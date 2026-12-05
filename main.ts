@@ -3,10 +3,10 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(out, { recursive: true });
 
-const story = `Di bukit teh berkabut, Pak Tirta memangkas awan mini di pot gerabah dengan gunting kuningan. Saat ia menyiram deretan awan putih empuk, Genta—bocah kurus penuh memar—menyelinap dari semak, melewati semua pot putih jinak, lalu menyambar pot buangan di pojok: bibit mendung hitam bergerigi yang menyengat lengannya dengan kilat kuning dan butiran es.
+const story = `Di panti wreda, tiap Pak Maman memukul kasur tua dengan rotan, debu kapuk di sinar matahari membentuk siluet mimpi terakhir pemiliknya. Dari serambi, Bu Ratna—lansia bisu yang selalu mendekap bantal biru kempis berkerak garam—turun menyodorkan bantal kerasnya.
 
-Tirta menyambar sarung tangan kulit dan menyusuri jejak es mencair ke tungku bata tua di terik kemarau.
+Saat ditepuk sekali, kabut kapuk tipis naik membentuk punggung pemuda bertopi pelaut di pagar kapal, namun runtuh separuh sebelum menoleh; tangan Bu Ratna menggapai udara kosong.
 
-Di balik lengkung bata, langkahnya terhenti. Genta menggigil bertelanjang dada setelah membalutkan kaus robeknya ke pot retak itu. Dekat bara ranting yang nyaris padam, ia membiarkan kilat menyengat buku jarinya sambil terus meniupkan uap hangat dari kaleng air ke gumpalan hitam yang gemetar. Perlahan duri mendung melunak jadi kabut jingga senja, lalu turun melingkar mengompres pipi bengkak Genta. Tirta urung masuk; ia menaruh seikat kayu kering dan dua roti hangat di ambang tungku, lalu pulang di bawah bintang.`;
+Perawat merobek bantal itu, membuang gumpalan kapuk kelabu yang membatu ke tong sampah, lalu mengisinya kapuk baru—namun saat ditepuk, hanya debu hampa tak berbentuk yang terbang. Maman memungut lagi gumpalan lama itu. Sebelum sinar senja habis, jemarinya menyisir sabar tiap simpul serat lengket air mata hingga mekar selembut awan dan menjahitnya kembali. Saat Bu Ratna menepuknya di cahaya jingga, kepulan perak membubung utuh: sang pelaut berbalik tersenyum, menempelkan kening ke punggung tangan ibunya, lalu luruh lembut saat Bu Ratna memejamkan mata.`;
 
 writeFileSync(`${out}/entry.txt`, story, 'utf8');
